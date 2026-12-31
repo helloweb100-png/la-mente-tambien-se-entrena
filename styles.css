@@ -395,6 +395,29 @@ html.menu-open{overflow:hidden}
 .pola-cap{font:italic 500 1.3rem var(--f-i);color:var(--y);align-self:center}
 .lib-actions{display:flex;flex-wrap:wrap;gap:1.2rem;align-items:center}
 
+/* ---------- S9b Diario - agenda ---------- */
+.diario{padding:5rem 0}
+.dia-grid{display:grid;gap:2.5rem}
+.dia-text{display:grid;gap:1.1rem;align-content:center;justify-items:start}
+.dia-text h2{margin:.2rem 0 0}
+.dia-text p{max-width:54ch;font-size:1.05rem}
+.dia-badge{display:inline-flex;align-items:center;gap:.9rem;padding:.55rem 1.3rem .55rem .6rem;border-radius:999px;background:#fff;border:1px solid rgba(10,38,71,.12);box-shadow:0 14px 34px -22px rgba(10,38,71,.4)}
+.dia-badge b{display:grid;place-items:center;flex:none;width:3.2rem;height:3.2rem;border-radius:50%;background:var(--navy);color:var(--y);font:700 1.6rem/1 var(--f-h)}
+.dia-badge span{font:600 .95rem/1.2 var(--f-c);letter-spacing:.14em;text-transform:uppercase;color:var(--navy)}
+.dia-actions{display:flex;flex-wrap:wrap;gap:1rem;margin-top:.4rem}
+.dia-actions .btn .ico{transition:transform .3s}
+.dia-actions .btn:hover .ico{transform:translateX(4px)}
+.dia-photos{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;width:100%;max-width:600px;margin-inline:auto}
+.dia-ph{margin:0;border-radius:22px;overflow:hidden;aspect-ratio:3/4;background:#dbe6f3;box-shadow:0 30px 60px -34px rgba(10,38,71,.55)}
+.dia-ph img{width:100%;height:100%;object-fit:cover}
+.dia-wide{grid-column:1/-1;aspect-ratio:16/10}
+@media (min-width:900px){
+  .diario{padding:8rem 0}
+  .dia-grid{grid-template-columns:repeat(12,1fr);align-items:center;gap:3rem}
+  .dia-text{grid-column:1/7}
+  .dia-photos{grid-column:7/13;max-width:none;margin:0;gap:1rem}
+}
+
 /* ---------- S10 Galería ---------- */
 .galeria{background:var(--deep)}
 .zoom{height:260vh;--p:1}
@@ -546,8 +569,9 @@ html.menu-open{overflow:hidden}
 
 /* menú con un botón más: apretar un poco en pantallas medianas */
 @media (min-width:900px) and (max-width:1099px){
-  .nav{gap:1rem}
+  .nav{gap:.85rem}
   .nav a{font-size:.9rem}
+  .site-header{padding:0 1.6rem}
 }
 
 /* pilares: scroll horizontal fijado (solo con movimiento permitido) */
