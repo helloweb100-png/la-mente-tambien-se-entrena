@@ -468,6 +468,7 @@ html.menu-open{overflow:hidden}
 .con-brain{position:absolute;right:-20%;top:50%;width:90%;height:90%;transform:translateY(-50%);opacity:.14;z-index:-1;pointer-events:none}
 .con-grid{display:grid;gap:2.5rem}
 .con-info{display:grid;gap:1rem;align-content:start}
+.con-actions{display:flex;flex-wrap:wrap;gap:.9rem;margin-top:.6rem}
 .con-list{list-style:none;display:grid;gap:.9rem;margin-top:1rem}
 .con-list li{display:flex;align-items:center;gap:.9rem}
 .con-list .ico{width:2.4rem;height:2.4rem;padding:.6rem;border-radius:50%;background:rgba(255,221,0,.14);color:var(--y)}
