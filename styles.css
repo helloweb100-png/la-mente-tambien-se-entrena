@@ -519,6 +519,12 @@ html.menu-open{overflow:hidden}
   .con-form{padding:2rem}
 }
 
+/* ---------- Celular y tablet: texto de la portada del libro legible (mín. 12 px) ---------- */
+@media (max-width:899px){
+  .bk-c{font-size:12px;max-width:220px}
+  .bk-d{font-size:12px;max-width:220px}
+}
+
 /* ---------- Escritorio 900+ ---------- */
 @media (min-width:900px){
   body{font-size:1.0625rem}
